@@ -52,3 +52,10 @@ This is because not only is it more efficient for us to write as few lines as po
 Naturally there will be sensible cases where a component needs a local state (e.g. a Dropdown which can be expanded or unexpanded, with options that are fetched dynamically from a server).
 
 In these cases extending `Component` may be warranted, but in an ideal world we would either inherit from `PureComponent` or implement a reliable `shouldComponentUpdate()` lifecycle method on the `class` instance.
+
+# Data
+If a component needs to load some data before rendering, this data should be fetching in a `componentWillMount()` method. It should **not** be fetching in either the `constructor()` or `render()` methods.
+
+This could be either a direct AJAX call or an Action dispatch if using a state management library such as Redux.
+
+The reason for this is so that data fetching does not block rendering. You should include a `loading...` message or component while you are waiting for the response of your AJAX call.
