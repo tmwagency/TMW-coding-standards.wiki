@@ -11,3 +11,7 @@ Use `const` wherever possible.
 # Tests
 
 Write unit tests.
+
+# jQuery
+
+jQuery should only be added in the most exceptional circumstances when **absolutely** necessary or when explicitly requested by a client.
