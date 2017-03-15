@@ -25,7 +25,30 @@ Wherever possible, we should be writing functional components. Compare the follo
 ```
 import React from 'react'
 
-const Example = ({ text }) => <div>{text}</div>
+const Greeting = ({ name }) => <div>Hello {name}!</div>
 
 export default Example
 ```
+
+```
+import React, { Component } from 'react'
+
+class Greeting extends Component {
+  constructor (props) {
+    super(props)
+  }
+
+  render () {
+    return (
+      <div>Hello {this.props.name}!</div>
+    )
+  }
+}
+
+export default Greeting
+```
+This is because not only is it more efficient for us to write as few lines as possible, but internally React is able to treat functional components as not having any backing State which can speed up DOM reconciliation when calculating updates.
+
+Naturally there will be sensible cases where a component needs a local state (e.g. a Dropdown which can be expanded or unexpanded, with options that are fetched dynamically from a server).
+
+In these cases extending `Component` may be warranted, but in an ideal world we would either inherit from `PureComponent` or implement a reliable `shouldComponentUpdate()` lifecycle method on the `class` instance.
