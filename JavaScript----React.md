@@ -62,3 +62,5 @@ The reason for this is so that data fetching does not block rendering. You shoul
 
 # Utility functions
 Where it makes sense, abstract utility functions out to a separate module that can be imported by components which depend on that function.
+
+As a general rule, keep `components` as thin, light, and **testable** as possible. Avoid using Mixins - these are now considered harmful.
