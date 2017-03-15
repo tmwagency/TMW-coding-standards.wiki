@@ -1,7 +1,6 @@
-# CSS
+> CSS Guidelines at TMW Unlimited by [@mrmartineau](https://github.com/mrmartineau)
 
 ## Contents
-
 1. [CSS](#css)
 	1. [General CSS Principles](#general-css-principles)
 	2. [Syntax and formatting](#syntax-and-formatting)
