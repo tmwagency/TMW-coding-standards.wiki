@@ -1,4 +1,4 @@
-> CSS Guidelines at TMW Unlimited
+# CSS
 
 ## Contents
 
@@ -24,6 +24,7 @@
 2. [Sass](#sass)
 	1. [Nesting](#nesting)
 	2. [@extend](#extend)
+	3. [Module Naming Helper Mixins](#module-naming-helper-mixins)
 
 ## General CSS Principles
 - Every time you write inline styles in your markup, a front-end developer somewhere dies - whether it's in a style tag or directly in the markup. **Don't do it.**
@@ -379,7 +380,7 @@ Ideally, one would improve the above code by add more descriptive classes to eac
 .header-nav-item-link {}
 ```
 
-### @extend
+## @extend
 Use caution when using the @extend operator. It can give unexpected results in the compiled CSS when used too liberally and can usually be avoided by using classes to extend styling in a more modular fashion.
 
 For example, rather than writing the following:
