@@ -1,4 +1,4 @@
-# CSS
+> CSS Guidelines at TMW Unlimited
 
 ## Contents
 
@@ -208,10 +208,8 @@ div.content {}
 }
 ```
 
-
 ## OOCSS
-
-When building components, or modules, try and keep a DRY, OO frame of mind.
+When building components, or modules, try and keep a 'DRY', 'OO' frame of mind.
 
 Instead of building dozens of unique components, try and spot repeated design patterns and abstract them; build these skeletons as base 'objects' and then peg classes onto these to extend their styling for more unique circumstances.
 
@@ -220,13 +218,10 @@ If you have to build a new component split it into structure and skin; build the
 Read:
 - [The Nav Abstraction](http://csswizardry.com/2011/09/the-nav-abstraction/)
 
-
 ## Typography
 @font-face should be used for font replacement. Where this is an issue, look to use tools such as [TypeKit](https://typekit.com/) or [fonts.com](http://fonts.com)
 
 To generate @font-face files, the [Font Squirrel font-face generator](http://www.fontsquirrel.com/fontface/generator) should be used.
-
-JavaScript replacement techniques should be avoided where possible, as they are painful, time-consuming and usually inaccurate. Flash replacement techniques (such as Sifr) should never be used.
 
 Always define [supporting font-size classes](http://csswizardry.com/2012/02/pragmatic-practical-font-sizing-in-css/), in conjunction with headers to avoid restyling header sizes.
 
@@ -271,12 +266,11 @@ Name classes and IDs by the nature of **what it is** rather than what it looks l
 ## Conditional Styles
 TODO: Modernizr, IE conditional classes
 
-
 If IE specific styling is required, look to utilise Paul Irish's [body/html class conditional for IE* targeting](http://paulirish.com/2008/conditional-stylesheets-vs-css-hacks-answer-neither/).
 
 
 ## !important
-It is okay to use `!important` on helper classes only. To add `!important` pre-emptively is fine, e.g. .error { color:red!important }, as you know you will always want this rule to take precedence.
+It is okay to use `!important` on helper classes only. To add `!important` pre-emptively is fine, e.g. `.error { color:red!important }`, as you know you will always want this rule to take precedence.
 
 Using `!important` reactively, e.g. to get yourself out of nasty specificity situations, is not advised. Rework your CSS and try to combat these issues by refactoring your selectors. Keeping selectors short and avoiding IDs will help you out here massively.
 
@@ -292,15 +286,10 @@ Every time you hard code a number think twice; if you can avoid it by using keyw
 
 Every hard-coded measurement you set is a commitment you might not necessarily want to keep.
 
-
 ## Images
 Image names should use dashes and be named so that their use is clear i.e. icon-facebook-blue.png
 
 It is hard to advise on a one size fits all solution for images currently. Instead there are a number of methods that should be considered and chosen from when approaching images in CSS.
-
-CSS sprites can be very useful for combining the number of images on your site into a single HTTP request. Sprites work in every browser, although care should be taken when including large sprites on mobile devices as memory limits can be reached when large image files are used. [Sprite Cow](http://www.spritecow.com/) is a great tool for generating the CSS required for positioning, as is [SpriteMe](http://spriteme.org/) for generating a sprite out of the images used on your site.
-
-Alternatively, converting your images to data URI's and including them in the CSS avoids HTTP requests entirely. This is however at the expense of older browser support, [namely Internet Explorer 7 and earlier](http://caniuse.com/datauri).
 
 At TMW, we currently use a combination of [GruntIcon](https://github.com/filamentgroup/grunticon), and data-uris, but this is reviewed on a project-by-project basis.
 
@@ -324,8 +313,6 @@ All work is considered in a responsive, mobile first, way unless the project dic
 Responsive design isn't just a way of developing, it is a way of thinking that needs to flow through the entire site development process from content, UX, design and development.
 
 It is recommended to read Ethan Marcotte's excellent book, [Responsive Web Design](http://www.abookapart.com/products/responsive-web-design) as well as the related [A List Apart article on the subject](http://alistapart.com/article/responsive-web-design/).
-
-It is out of the scope of this document to go through the specifics of developing responsively, but some suggested techniques that we use during development are talked about in [Sass – Mobile First](#sass-mobilefirst).
 
 ---
 
