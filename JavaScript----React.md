@@ -53,9 +53,12 @@ Naturally there will be sensible cases where a component needs a local state (e.
 
 In these cases extending `Component` may be warranted, but in an ideal world we would either inherit from `PureComponent` or implement a reliable `shouldComponentUpdate()` lifecycle method on the `class` instance.
 
-# Data
+# Fetching Data
 If a component needs to load some data before rendering, this data should be fetching in a `componentWillMount()` method. It should **not** be fetching in either the `constructor()` or `render()` methods.
 
 This could be either a direct AJAX call or an Action dispatch if using a state management library such as Redux.
 
 The reason for this is so that data fetching does not block rendering. You should include a `loading...` message or component while you are waiting for the response of your AJAX call.
+
+# Utility functions
+Where it makes sense, abstract utility functions out to a separate module that can be imported by components which depend on that function.
