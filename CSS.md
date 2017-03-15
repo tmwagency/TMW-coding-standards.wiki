@@ -408,9 +408,11 @@ For example, rather than writing the following:
 
 Simply add the class to the masthead markup instead:
 
+```html
 <div class="masthead section-centered">
   …
 </div>
+```
 
 Doing this will help to keep your styling modular and more reusable.
 
