@@ -1,1 +1,31 @@
-# React
+# Creating a React app
+
+When we start a new React app, the first question we need to answer is whether or not it will include our Kickoff front-end framework.
+
+If the answer is **no**, we will use [Create React App](https://github.com/facebookincubator/create-react-app)
+
+If the answer is **yes**, we will use [Create Kickoff App](https://github.com/TryKickoff/create-kickoff-app)
+
+Both of these projects automate the proper set up of new apps, including using Webpack for module bundling and hot-reloading for development servers.
+
+The latter also includes the Kickoff framework, allowing you to customise a copy of the Kickoff source to suit your project.
+
+# Other React-family libraries
+
+Libraries like React Router, Redux, or RxJS may be added as and when appropriate. They should **not** however, be included "out of the box" as each project will differ.
+
+As with adding any packages, it is important to avoid complexity for complexity's sake.
+
+Ask yourself what the capabilities you want the application to have are, and whether or not that should rely on a library for managing complex state (Redux). It may be enough to have Higher-Order-Components which hold State for their children.
+
+# Writing React
+
+Wherever possible, we should be writing functional components. Compare the following examples:-
+
+```
+import React from 'react'
+
+const Example = ({ text }) => <div>{text}</div>
+
+export default Example
+```
