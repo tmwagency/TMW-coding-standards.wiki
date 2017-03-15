@@ -7,3 +7,7 @@ In general, ES6 syntax such as Arrow Functions and Object spread operators shoul
 # const, let, and var
 
 Use `const` wherever possible.
+
+# Tests
+
+Write unit tests.
