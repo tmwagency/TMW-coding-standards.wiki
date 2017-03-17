@@ -25,13 +25,13 @@ Make use of HTML5 elements such as `<header>`, `<article>`, and `<section>` wher
 <!-- bad -->
 <div>
   <div>Article content</div>
-  <div>Sidebar content</div>
+  <div>Header content</div>
 </div>
 
 <!-- good -->
 <section>
   <article>Article content</article>
-  <aside>Sidebar content</aside>
+  <header>Header content</header>
 </section>
 ```
 
