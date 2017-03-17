@@ -72,7 +72,8 @@ export default ExampleForm
 
 ---
 ## Theming
-- You can change the theme by change the theme for `<Forms />` by changing the `@import` line and adding an extra prop.
+- You can change the theme by change the theme for `<Forms />` by changing the `@import` line and adding an extra `material` prop
+- Unlike ordinary Kickoff, you do not need to worry about changing the `<Form />` markup. This is handled for you when you include the extra prop.
 
 ```
 @import "form-theme-standard";
