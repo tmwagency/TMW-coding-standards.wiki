@@ -30,6 +30,7 @@ HTML have a number of [semantic constructs](http://www.bbc.co.uk/guidelines/futu
 </section>
 ```
 
+---
 
 ## HTML5 Elements
 
