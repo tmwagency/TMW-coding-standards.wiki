@@ -7,4 +7,6 @@
 
 This is functionality that could easily be added to the original project, but doing so requires `ejecting` which comes with certain ramifications (e.g. losing the ability to easily upgrade tooling)
 
-Create Kickoff App solves this an abstracts the underlying complexity away. Developers don't have to worry about manually adding in the SASS pre-processor every time they start a new build, and tooling updates are as simple as updating `kickoff-scripts` in any project using this tool.
+Create Kickoff App solves this as it abstracts the underlying complexity away.
+
+Developers don't have to worry about manually adding in the SASS pre-processor and the Kickoff source every time they start a new build, and tooling updates are as simple as updating the `kickoff-scripts` dependency.
