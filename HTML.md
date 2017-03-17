@@ -16,6 +16,9 @@ To ensure HTML5 markup compatibility with older browsers, use either:
 
 Authors are reminded to always use markup which represents the semantics of the content in the document being created.
 HTML have a number of [semantic constructs](http://www.bbc.co.uk/guidelines/futuremedia/technical/semantic_markup.shtml) that allow search engines and screen readers to understand the relationships between the pieces of content.
+
+### HTML5 Elements
+
 ```html
 <!-- bad -->
 <div>
@@ -31,8 +34,6 @@ HTML have a number of [semantic constructs](http://www.bbc.co.uk/guidelines/futu
 ```
 
 ---
-
-## HTML5 Elements
 
 ## Attribute Values
 
