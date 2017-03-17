@@ -4,7 +4,9 @@
 
 **Kickoff React** is a simple set of functional React components which can be used as syntactic sugar for Kickoff markup in React components.
 
-In other words; it renders sensibly-named `<div>` elements with the corresponding Kickoff class.
+In other words; it aliases `<div>` elements with the corresponding Kickoff class, so you can render things like `<Grid />`, `<Row />`, and `<Column />`.
+
+There's no reason you **need** to use this to use Kickoff with React. You can `render` exactly the same content using `className` manually.
 
 ## Example
 ```
