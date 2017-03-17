@@ -28,3 +28,5 @@ const ExampleGrid = () => <Grid gutter='gutter' stack='mid'>
 
 export default ExampleGrid
 ```
+
+![](https://raw.githubusercontent.com/tmwagency/TMW-frontend-guidelines/master/images/javascript/Kickoff-React.png)
