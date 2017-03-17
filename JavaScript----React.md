@@ -20,6 +20,7 @@ Ask yourself what the capabilities you want the application to have are, and whe
 
 # Writing React
 
+## Functional Components
 Wherever possible, we should be writing functional components. Compare the following examples:-
 
 ```
@@ -52,6 +53,62 @@ This is because not only is it more efficient for us to write as few lines as po
 Naturally there will be sensible cases where a component needs a local state (e.g. a Dropdown which can be expanded or unexpanded, with options that are fetched dynamically from a server).
 
 In these cases extending `Component` may be warranted, but in an ideal world we would either inherit from `PureComponent` or implement a reliable `shouldComponentUpdate()` lifecycle method on the `class` instance.
+
+## Examples
+- use ES6 `import` syntax
+- only `import` the things you need rather than `requiring` the entire module and then only using part
+```
+// Good
+import React, { Component } from 'react'
+
+// Bad
+var React = require('react')
+var Component = React.Component
+```
+---
+- separate your `const` declarations and your `exports`
+- often we need to wrap `exports` in styling or data handling libraries (e.g. Radium, GraphQL, etc.)
+```
+// Good
+const Greeting = () => {
+  ...
+}
+
+export default Greeting
+
+// Bad
+export default Greeting = () => {
+  ...
+}
+```
+---
+- use Object destructuring to only expose required props to component functions
+- don't keep referencing `this.props` or `this.state`
+- don't declare new variables from `this.props` or `this.state`
+```
+// Good
+const Greeting = ({ name }) => <div>Hello {name}!</div>
+
+// Bad
+const Greeting = () => <div>Hello {this.props.name}!</div>
+
+// Also Bad
+const Greeting = () => {
+  var name = this.props.name
+  return <div>Hello {name}!</div>
+}
+```
+---
+- use ES6 Arrow function syntax
+```
+// Good
+const Greeting = () => <div>...</div>
+
+// Bad
+function Greeting () {
+  return <div>...</div>
+}
+```
 
 # Fetching Data
 If a component needs to load some data before rendering, this data should be fetching in a `componentWillMount()` method. It should **not** be fetching in either the `constructor()` or `render()` methods.
