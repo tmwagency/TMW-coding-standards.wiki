@@ -12,6 +12,7 @@ There's no reason you **need** to use this to use Kickoff with React. You can `r
 ⚠️ **NOT ON NPM** ⚠️
 
 For now, the library is not published on NPM. In order to use it, you will need to clone a local copy and [link](https://github.com/tmwagency/TMW-frontend-guidelines/wiki/Tooling#local-packages) it to your project.
+
 ---
 
 ## Example
