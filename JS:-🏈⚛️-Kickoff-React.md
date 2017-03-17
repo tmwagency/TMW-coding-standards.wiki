@@ -69,3 +69,27 @@ const ExampleForm = () => <Form>
 export default ExampleForm
 ```
 ![](https://raw.githubusercontent.com/tmwagency/TMW-frontend-guidelines/master/images/javascript/Kickoff-React-Form.png)
+
+---
+## Theming
+- You can change the theme by change the theme for `<Forms />` by changing the `@import` line and adding an extra prop.
+
+```
+@import "form-theme-standard";
+```
+```
+<Form>
+  ...
+</Form>
+```
+![](https://raw.githubusercontent.com/tmwagency/TMW-frontend-guidelines/master/images/javascript/Kickoff-React-Theme-Standard.png)
+
+```
+@import "form-theme-material";
+```
+```
+<Form material>
+  ...
+</Form>
+```
+![](https://raw.githubusercontent.com/tmwagency/TMW-frontend-guidelines/master/images/javascript/Kickoff-React-Theme-Material.png)
