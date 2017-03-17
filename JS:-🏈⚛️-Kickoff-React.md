@@ -11,22 +11,20 @@ In other words; it renders sensibly-named `<div>` elements with the correspondin
 import React from 'react'
 import { Column, Grid } from 'kickoff-react'
 
-const ExampleGrid = () => <div>
-  <Grid gutter='gutter' stack='mid'>
-    <Column span={3}>
-      ...
-    </Column>
-    <Column span={3}>
-      ...
-    </Column>
-    <Column span={3}>
-      ...
-    </Column>
-    <Column span={3}>
-      ...
-    </Column>
-  </Grid>
-</div>
+const ExampleGrid = () => <Grid gutter='gutter' stack='mid'>
+  <Column span={3}>
+    ...
+  </Column>
+  <Column span={3}>
+    ...
+  </Column>
+  <Column span={3}>
+    ...
+  </Column>
+  <Column span={3}>
+    ...
+  </Column>
+</Grid>
 
 export default ExampleGrid
 ```
