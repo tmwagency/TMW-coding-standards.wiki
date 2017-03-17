@@ -14,6 +14,23 @@ To ensure HTML5 markup compatibility with older browsers, use either:
 
 ## Semantic Markup
 
+Authors are reminded to always use markup which represents the semantics of the content in the document being created.
+HTML have a number of [semantic constructs](http://www.bbc.co.uk/guidelines/futuremedia/technical/semantic_markup.shtml) that allow search engines and screen readers to understand the relationships between the pieces of content.
+```
+// bad
+<div>
+  <div>Article content</div>
+  <div>Sidebar content</div>
+</div>
+
+// good
+<section>
+  <article>Article content</article>
+  <aside>Sidebar content</aside>
+</section>
+```
+
+
 ## HTML5 Elements
 
 ## Attribute Values
