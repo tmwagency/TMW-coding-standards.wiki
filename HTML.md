@@ -19,7 +19,7 @@ HTML have a number of [semantic constructs](http://www.bbc.co.uk/guidelines/futu
 
 #### HTML5 Elements
 
-Make use of HTML5 elements such as <header>, <article>, and <section> where appropriate, to provide semantic value to the document.
+Make use of HTML5 elements such as `<header>`, `<article>`, and `<section>` where appropriate, to provide semantic value to the document.
 
 ```html
 <!-- bad -->
