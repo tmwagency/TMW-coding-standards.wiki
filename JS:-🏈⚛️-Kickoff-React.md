@@ -16,6 +16,7 @@ For now, the library is not published on NPM. In order to use it, you will need 
 ---
 
 ## Examples
+### Grid
 ```
 import React from 'react'
 import { Column, Grid } from 'kickoff-react'
@@ -40,6 +41,7 @@ export default ExampleGrid
 
 ![](https://raw.githubusercontent.com/tmwagency/TMW-frontend-guidelines/master/images/javascript/Kickoff-React.png)
 ---
+### Form
 ```
 import React from 'react'
 import { Actions, Button, Control, Fieldset, Form, Input, Label, Legend, Textarea } from 'kickoff-react'
@@ -66,3 +68,4 @@ const ExampleForm = () => <Form>
 
 export default ExampleForm
 ```
+![](https://raw.githubusercontent.com/tmwagency/TMW-frontend-guidelines/master/images/javascript/Kickoff-React-Form.png)
