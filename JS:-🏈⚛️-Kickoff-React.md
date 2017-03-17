@@ -15,7 +15,7 @@ For now, the library is not published on NPM. In order to use it, you will need 
 
 ---
 
-## Example
+## Examples
 ```
 import React from 'react'
 import { Column, Grid } from 'kickoff-react'
@@ -39,3 +39,30 @@ export default ExampleGrid
 ```
 
 ![](https://raw.githubusercontent.com/tmwagency/TMW-frontend-guidelines/master/images/javascript/Kickoff-React.png)
+---
+```
+import React from 'react'
+import { Actions, Button, Control, Fieldset, Form, Input, Label, Legend, Textarea } from 'kickoff-react'
+
+const ExampleForm = () => <Form>
+  <Fieldset>
+    <Legend>Your form</Legend>
+    <Control>
+      <Label for='text'>Text</Label>
+      <Input id='text' placeholder='Some text' required />
+    </Control>
+
+    <Control>
+      <Label for='comments'>Textarea</Label>
+      <Textarea id='comments' rows={3} cols={50} />
+    </Control>
+  </Fieldset>
+
+  <Actions>
+    <Button primary type='submit' value='Submit' />
+    <Button type='reset' value='Cancel' />
+  </Actions>
+</Form>
+
+export default ExampleForm
+```
