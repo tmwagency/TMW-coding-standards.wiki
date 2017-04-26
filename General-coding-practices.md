@@ -29,5 +29,8 @@ Each technology will have their own recommended dependencies. Please find them i
 ## When to modify 3rd party dependencies
 The general rule is to 🚫 **NEVER** 🚫 modify a 3rd party dependency **without a VERY good reason for doing so**. If you are modifying a dependency, you have to notify all other team members on the project and document it clearly in the codebase (where the module is used) and in the project documentation.
 
+## Making your own modules for re-use
+Rather than writing everything from scratch and always choosing a 3rd party dependency, it is often wise to publish your own module so that future projects can make use of your efforts.
+
 # Code review process
 To be completed by @JP
