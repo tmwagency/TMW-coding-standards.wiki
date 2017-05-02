@@ -1,0 +1,9 @@
+Accessibility is an extremely important part of any web project. While the SOW, functional spec or user-stories might not directly mention a11y, it is up to each developer to ensure that best efforts are made to make our websites as accessible as possible.
+
+## A11y tools and resources:
+* [tenon.io](https://tenon.io/) - a11y tester
+* [a11yproject.com/checklist.html](http://a11yproject.com/checklist.html) - a11y checklist
+* [a11yproject.com](http://a11yproject.com/) - a11y resources
+* [w3.org/WAI/ER/tools/](https://www.w3.org/WAI/ER/tools/) - list of a11y tools from the W3C
+* [allyjs.io](https://allyjs.io/index.html) - JavaScript library to help modern web applications with accessibility concerns by making accessibility simpler
+* [Four principles of Accessibility](https://www.w3.org/TR/UNDERSTANDING-WCAG20/intro.html#introduction-fourprincs-head)
