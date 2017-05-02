@@ -1,3 +1,5 @@
+> Accessibility Guidelines at TMW Unlimited by [@mrmartineau](https://github.com/mrmartineau)
+
 Accessibility is an extremely important part of any web project. While the SOW, functional spec or user-stories might not directly mention a11y, it is up to each developer to ensure that best efforts are made to make our websites as accessible as possible.
 
 ## A11y tools and resources:
