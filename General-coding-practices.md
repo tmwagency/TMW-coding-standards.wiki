@@ -1,3 +1,5 @@
+> General coding practices for TMW Umlimited by [@mrmartineau](/mrmartineau)
+
 # Working with 3rd party dependencies
 Working with 3rd party dependencies (from npm, Nuget etc) is common, but we need to ensure that all developers have a shared understanding about how and when they should be used in our projects. This includes choosing from a list of our recommended dependencies; if and when to modify 3rd party dependencies; and 
 
