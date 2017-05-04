@@ -4,6 +4,7 @@ Accessibility is an extremely important part of any web project. While the SOW, 
 
 ## A11y tools and resources:
 * [Interactive WCAG](http://code.viget.com/interactive-wcag/) guidelines - cheatsheet for A, AA & AAA
+* [awesome-a11y](https://github.com/brunopulis/awesome-a11y) - massive list of a11y-related resources & information
 * [tenon.io](https://tenon.io/) - a11y tester
 * [a11yproject.com/checklist.html](http://a11yproject.com/checklist.html) - a11y checklist
 * [a11yproject.com](http://a11yproject.com/) - a11y resources
