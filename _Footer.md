@@ -1,0 +1,1 @@
+# Expand the 'Pages' navigation section to the right to navigate when using the guidelines 👉
