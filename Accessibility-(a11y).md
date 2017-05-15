@@ -11,3 +11,6 @@ Accessibility is an extremely important part of any web project. While the SOW, 
 * [w3.org/WAI/ER/tools/](https://www.w3.org/WAI/ER/tools/) - list of a11y tools from the W3C
 * [allyjs.io](https://allyjs.io/index.html) - JavaScript library to help modern web applications with accessibility concerns by making accessibility simpler
 * [Four principles of Accessibility](https://www.w3.org/TR/UNDERSTANDING-WCAG20/intro.html#introduction-fourprincs-head)
+* [Aria landmarks example](https://w3c.github.io/aria-practices/examples/landmarks/index.html)
+* [A11y Style-guide](http://a11y-style-guide.com/style-guide/) - markup examples and best practices
+* [Inclusive Components](https://inclusive-components.design/) - A blog trying to be a pattern library. All about designing inclusive web interfaces, piece by piece.
