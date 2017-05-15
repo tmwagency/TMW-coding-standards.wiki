@@ -1,11 +1,19 @@
 Welcome to the TMW coding standards wiki!
 
+## General
+* [General coding practices](/tmwagency/TMW-coding-standards/wiki/General-coding-practices)
 * [Accessibility (A11y)](/tmwagency/TMW-coding-standards/wiki/Accessibility-(a11y))
-* [](/tmwagency/TMW-coding-standards/wiki/)
-* [](/tmwagency/TMW-coding-standards/wiki/)
-* [](/tmwagency/TMW-coding-standards/wiki/)
-* [](/tmwagency/TMW-coding-standards/wiki/)
-* [](/tmwagency/TMW-coding-standards/wiki/)
-* [](/tmwagency/TMW-coding-standards/wiki/)
+* [Performance](/tmwagency/TMW-coding-standards/wiki/Performance)
+* [Recommended IDE plugins](/tmwagency/TMW-coding-standards/wiki/Recommended-IDE-plugins)
+* [Tooling](/tmwagency/TMW-coding-standards/wiki/Tooling)
 
-Open the navigation to the right to read our guidelines 👉
+## Front-end
+* [CSS](/tmwagency/TMW-coding-standards/wiki/CSS)
+* [HTML](/tmwagency/TMW-coding-standards/wiki/HTML)
+* [Kickoff](/tmwagency/TMW-coding-standards/wiki/Kickoff) - Kickoff is TMW's front-end framework
+
+### JavaScript
+* [JavaScript: General](/tmwagency/TMW-coding-standards/wiki/JavaScript:-General)
+  * [JavaScript: React](/tmwagency/TMW-coding-standards/wiki/JavaScript:-React)
+  * [JavaScript: Kickoff+React](/tmwagency/TMW-coding-standards/wiki/JavaScript:-Kickoff-React)
+  * [Tooling: Create Kickoff App](/tmwagency/TMW-coding-standards/wiki/Tooling:-Create-Kickoff-App)
